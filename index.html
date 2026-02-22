@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Memory Allocation Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Memory Allocation Simulator</h1>
+        <p>Simulation of First Fit, Best Fit and Worst Fit Techniques</p>
+
+        <div class="input-section">
+            <h2>Enter Memory Blocks (comma separated KB)</h2>
+            <input type="text" id="blocksInput" placeholder="Example: 100, 500, 200, 300, 600">
+
+            <h2>Enter Processes (comma separated KB)</h2>
+            <input type="text" id="processInput" placeholder="Example: 212, 417, 112, 426">
+
+            <div class="buttons">
+                <button onclick="runSimulation('first')">First Fit</button>
+                <button onclick="runSimulation('best')">Best Fit</button>
+                <button onclick="runSimulation('worst')">Worst Fit</button>
+            </div>
+        </div>
+
+        <div id="outputSection"></div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
